@@ -17,6 +17,8 @@ I build responsive websites, web applications, and database-driven systems.
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Next,js](https://img.shields.io/badge/Next.js-FF2D20?style=for-the-badge&logo=Next.js&logoColor=white)
+
 
 ---
 
