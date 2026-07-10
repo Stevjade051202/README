@@ -28,10 +28,6 @@ I build responsive websites, web applications, and database-driven systems.
 
 ---
 
-## 📊 GitHub Stats
-![Jade's GitHub stats](https://github-readme-stats.vercel.app/api?username=Stevjade051202&show_icons=true&theme=tokyonight)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Stevjade051202&layout=compact&theme=tokyonight)
 
 ---
 
